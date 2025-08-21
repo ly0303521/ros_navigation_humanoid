@@ -16,14 +16,12 @@ find_package(catkin REQUIRED COMPONENTS
 
 catkin_package(
  INCLUDE_DIRS 
- include
 )
 
 ###########
 ## Build ##
 ###########
 include_directories(
-  include
   ${catkin_INCLUDE_DIRS}
 )
 
@@ -76,9 +74,7 @@ if(CMAKE_INSTALL_PREFIX)
     RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
   )
 
-  install(DIRECTORY include/${PROJECT_NAME}/
-    DESTINATION ${CATKIN_PACKAGE_INCLUDE_DESTINATION}
-  )
+
 
   install(DIRECTORY launch DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})
   install(DIRECTORY maps DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})
